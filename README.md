@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/card.png" alt="AI Opportunity Agent" width="100%"></p>
+<p align="center"><img src="docs/card.svg" alt="Lodestar" width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/shahmahmudhasanrhythm/ai-opportunity-agent/actions/workflows/tests.yml"><img src="https://github.com/shahmahmudhasanrhythm/ai-opportunity-agent/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
@@ -6,7 +6,9 @@
   <img src="https://img.shields.io/badge/license-MIT-5eead4" alt="MIT license">
 </p>
 
-A Streamlit app that finds **undergraduate AI internships, research programs, fellowships and hackathons**, reads each posting with Gemini, and lets you sort through them like a swipe deck.
+<p align="center"><sub>formerly <b>AI Opportunity Agent</b></sub></p>
+
+Lodestar is a Streamlit app that finds **undergraduate AI internships, research programs, fellowships and hackathons**, reads each posting with Gemini, and lets you sort through them like a swipe deck.
 
 I built it because, as a first-year student, I was spending hours on searches that mostly returned PhD and senior roles.
 
